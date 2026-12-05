@@ -169,8 +169,8 @@
      ------------------------------------------------------------------------ */
   function syncThemeIcons() {
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-    if (els.themeSun) els.themeSun.hidden = isDark;
-    if (els.themeMoon) els.themeMoon.hidden = !isDark;
+    if (els.themeSun) els.themeSun.toggleAttribute("hidden", isDark);
+    if (els.themeMoon) els.themeMoon.toggleAttribute("hidden", !isDark);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) metaTheme.setAttribute("content", isDark ? "#13110f" : "#f6f1e7");
   }
