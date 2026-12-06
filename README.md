@@ -2,7 +2,7 @@
 
 日本と世界の有名歌手34組（日本20組・海外14組）の幼少期・家庭環境・音楽との出会い・決定的転機・下積み時代から名曲誕生までを辿る音楽伝記Webアーカイブです。
 
-- **公開サイト（GitHub Pages）**: https://pg-darksan.github.io/singer-origins/
+- **公開サイト（GitHub Pages）**: https://singer-origins.hisator-notebook.com/
 - **スポンサー広告（PR）**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な機能
