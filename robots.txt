@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://singer-origins.hisator-notebook.com/sitemap.xml
